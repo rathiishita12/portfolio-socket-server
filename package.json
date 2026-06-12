@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-socket-server",
+  "version": "1.0.0",
+  "description": "WebSocket server for Next.js 3D Portfolio live cursors and chat",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
